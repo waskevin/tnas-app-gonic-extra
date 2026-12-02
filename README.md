@@ -17,7 +17,7 @@ services:
     image: sentriz/gonic:c9dd2da
     restart: unless-stopped
     ports:
-      - "4747:4747"
+      - "4747:80"
     volumes:
       - ./app-data:/data
 ```
