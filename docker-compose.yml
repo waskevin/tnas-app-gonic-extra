@@ -6,3 +6,12 @@ services:
       - "4747:80"
     volumes:
       - ./app-data:/data
+      - ./music:/music:ro
+      - ./podcasts:/podcasts
+      - ./playlists:/playlists
+      - ./cache:/cache
+    environment:
+      - GONIC_MUSIC_PATH=/music
+      - GONIC_PODCASTS_PATH=/podcasts
+      - GONIC_PLAYLIST_PATH=/playlists
+      - GONIC_CACHE_PATH=/cache
