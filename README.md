@@ -33,3 +33,5 @@ services:
 ```
 
 Upstream: https://github.com/sentriz/gonic
+- App IDs: `gonic-extra-tnas`, `gonic-extra-tnas-arm64`
+- Package version: `1.0.2`
